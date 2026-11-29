@@ -1,6 +1,6 @@
-# Privacy Policy for Mancala
+# Privacy Policy for Henry's Mancala / Mancala
 
-**Effective Date:** November 22, 2026
+**Effective Date:** November 28, 2026
 
 Mancala is a standalone, offline board game. Your privacy is simple: **this app does not collect, transmit, or share any personal data.**
 
